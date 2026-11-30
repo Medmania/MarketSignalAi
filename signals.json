@@ -1,59 +1,32 @@
 {
-  "last_updated": "28 Nov 2026, 12:58 AM IST",
+  "last_updated": "30 Nov 2026, 09:27 PM IST",
   "signals": [
-    {
-      "ticker": "RELIANCE.NS",
-      "type": "EXIT",
-      "price": NaN,
-      "rsi": 78.79,
-      "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "28 Nov 2026, 12:58 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 78.79)."
-    },
     {
       "ticker": "HDFCBANK.NS",
       "type": "EXIT",
-      "price": NaN,
-      "rsi": 76.6,
+      "price": 874.3,
+      "rsi": 73.23,
       "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "28 Nov 2026, 12:58 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 76.6)."
+      "time": "30 Nov 2026, 09:27 PM IST",
+      "analysis": "EXIT trigger active at \u20b9874.3 (RSI: 73.23)."
     },
     {
       "ticker": "SBIN.NS",
       "type": "EXIT",
-      "price": NaN,
-      "rsi": 80.84,
+      "price": 1164.5,
+      "rsi": 78.92,
       "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "28 Nov 2026, 12:58 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 80.84)."
+      "time": "30 Nov 2026, 09:27 PM IST",
+      "analysis": "EXIT trigger active at \u20b91164.5 (RSI: 78.92)."
     },
     {
       "ticker": "ITC.NS",
       "type": "EXIT",
-      "price": NaN,
-      "rsi": 77.79,
+      "price": 310.55,
+      "rsi": 75.14,
       "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "28 Nov 2026, 12:58 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 77.79)."
-    },
-    {
-      "ticker": "MARUTI.NS",
-      "type": "EXIT",
-      "price": NaN,
-      "rsi": 73.0,
-      "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "28 Nov 2026, 12:58 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 73.0)."
-    },
-    {
-      "ticker": "KOTAKBANK.NS",
-      "type": "EXIT",
-      "price": NaN,
-      "rsi": 77.41,
-      "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "28 Nov 2026, 12:58 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 77.41)."
+      "time": "30 Nov 2026, 09:27 PM IST",
+      "analysis": "EXIT trigger active at \u20b9310.55 (RSI: 75.14)."
     }
   ]
 }
