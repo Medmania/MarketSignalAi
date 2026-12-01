@@ -1,23 +1,23 @@
 {
-  "last_updated": "01 Dec 2026, 04:54 AM IST",
+  "last_updated": "02 Dec 2026, 04:27 AM IST",
   "signals": [
     {
       "ticker": "SBIN.NS",
       "type": "EXIT",
       "price": NaN,
-      "rsi": 74.88,
+      "rsi": 76.76,
       "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "01 Dec 2026, 04:54 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 74.88)."
+      "time": "02 Dec 2026, 04:27 AM IST",
+      "analysis": "EXIT trigger active at \u20b9nan (RSI: 76.76)."
     },
     {
       "ticker": "ITC.NS",
       "type": "EXIT",
       "price": NaN,
-      "rsi": 72.15,
+      "rsi": 81.66,
       "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "01 Dec 2026, 04:54 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 72.15)."
+      "time": "02 Dec 2026, 04:27 AM IST",
+      "analysis": "EXIT trigger active at \u20b9nan (RSI: 81.66)."
     }
   ]
 }
