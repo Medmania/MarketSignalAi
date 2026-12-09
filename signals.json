@@ -1,4 +1,14 @@
 {
-  "last_updated": "09 Dec 2026, 03:26 AM IST",
-  "signals": []
+  "last_updated": "09 Dec 2026, 11:44 PM IST",
+  "signals": [
+    {
+      "ticker": "INFY.NS",
+      "type": "EXIT",
+      "price": 1252.8,
+      "rsi": 73.5,
+      "indicators": "MACD: Bullish Crossover | Vol: Normal",
+      "time": "09 Dec 2026, 11:44 PM IST",
+      "analysis": "EXIT trigger active at \u20b91252.8 (RSI: 73.5)."
+    }
+  ]
 }
