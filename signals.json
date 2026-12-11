@@ -1,23 +1,4 @@
 {
-  "last_updated": "11 Dec 2026, 01:29 AM IST",
-  "signals": [
-    {
-      "ticker": "TCS.NS",
-      "type": "EXIT",
-      "price": NaN,
-      "rsi": 73.79,
-      "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "11 Dec 2026, 01:29 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 73.79)."
-    },
-    {
-      "ticker": "INFY.NS",
-      "type": "EXIT",
-      "price": NaN,
-      "rsi": 77.79,
-      "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "11 Dec 2026, 01:29 AM IST",
-      "analysis": "EXIT trigger active at \u20b9nan (RSI: 77.79)."
-    }
-  ]
+  "last_updated": "11 Dec 2026, 08:58 AM IST",
+  "signals": []
 }
