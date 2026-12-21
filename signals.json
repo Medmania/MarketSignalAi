@@ -1,14 +1,23 @@
 {
-  "last_updated": "21 Dec 2026, 05:40 PM IST",
+  "last_updated": "22 Dec 2026, 01:19 AM IST",
   "signals": [
+    {
+      "ticker": "LT.NS",
+      "type": "EXIT",
+      "price": NaN,
+      "rsi": 76.01,
+      "indicators": "MACD: Bullish Crossover | Vol: Normal",
+      "time": "22 Dec 2026, 01:19 AM IST",
+      "analysis": "EXIT trigger active at \u20b9nan (RSI: 76.01)."
+    },
     {
       "ticker": "SUNPHARMA.NS",
       "type": "EXIT",
-      "price": 2160.0,
-      "rsi": 79.57,
+      "price": NaN,
+      "rsi": 81.68,
       "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "21 Dec 2026, 05:40 PM IST",
-      "analysis": "EXIT trigger active at \u20b92160.0 (RSI: 79.57)."
+      "time": "22 Dec 2026, 01:19 AM IST",
+      "analysis": "EXIT trigger active at \u20b9nan (RSI: 81.68)."
     }
   ]
 }
