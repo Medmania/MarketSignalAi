@@ -1,5 +1,5 @@
 {
-  "last_updated": "22 Dec 2026, 05:27 PM IST",
+  "last_updated": "22 Dec 2026, 11:03 PM IST",
   "signals": [
     {
       "ticker": "SUNPHARMA.NS",
@@ -7,7 +7,7 @@
       "price": 2150.0,
       "rsi": 81.1,
       "indicators": "MACD: Bullish Crossover | Vol: Normal",
-      "time": "22 Dec 2026, 05:27 PM IST",
+      "time": "22 Dec 2026, 11:03 PM IST",
       "analysis": "EXIT trigger active at \u20b92150.0 (RSI: 81.1)."
     }
   ]
